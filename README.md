@@ -2,7 +2,7 @@
 
 Welcome to the official public repository for verified, safe, and optimized modified Android applications and games. 
 
----
+--
 
 ## 🌟 Featured Releases & Clean Mirrors
 
